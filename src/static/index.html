@@ -15,6 +15,35 @@
     <main>
       <section id="activities-container">
         <h3>Available Activities</h3>
+        <div class="toolbar" id="filter-toolbar">
+          <input
+            type="search"
+            id="search-input"
+            placeholder="Search activities..."
+            aria-label="Search activities"
+          />
+          <select id="category-filter" aria-label="Filter by category">
+            <option value="">All categories</option>
+            <!-- Category options will be loaded here -->
+          </select>
+          <select id="day-filter" aria-label="Filter by day">
+            <option value="">All days</option>
+            <option>Monday</option>
+            <option>Tuesday</option>
+            <option>Wednesday</option>
+            <option>Thursday</option>
+            <option>Friday</option>
+            <option>Saturday</option>
+            <option>Sunday</option>
+          </select>
+          <select id="sort-filter" aria-label="Sort activities">
+            <option value="name">Sort by name</option>
+            <option value="day">Sort by day</option>
+            <option value="availability">Sort by availability</option>
+          </select>
+          <button type="button" id="reset-filters" class="secondary">Reset</button>
+        </div>
+        <div id="results-count" class="results-count" role="status" aria-live="polite"></div>
         <div id="activities-list">
           <!-- Activities will be loaded here -->
           <p>Loading activities...</p>
